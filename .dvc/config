@@ -2,3 +2,5 @@
     remote = storage
 ['remote "storage"']
     url = gdrive://1WppqiRg7Kz_JRbjTwPNhsOo0LGTKkzHk
+    gdrive_client_id = 847333261028-opcb2m0br16ggdpkhfnifu6u7a3t5s35.apps.googleusercontent.com
+    gdrive_client_secret = ...
