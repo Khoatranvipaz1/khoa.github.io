@@ -3,7 +3,7 @@ import yaml
 from sklearn.model_selection import train_test_split
 
 class DataPreprocessing:
-    def __init__(self, df, config_path="Day3/params.yaml"):
+    def __init__(self, df, config_path="configs/day3_params.yaml"):
         self.df = df
         with open(config_path, 'r') as f:
             self.config = yaml.safe_load(f)
